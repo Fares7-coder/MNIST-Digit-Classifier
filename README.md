@@ -4,7 +4,7 @@ A convolutional neural network that classifies handwritten digits (0–9), packa
 
 ## What it does
 
-- Trains a CNN on the MNIST dataset with PyTorch
+- Trains a CNN on the MNIST dataset with PyTorch (downloaded automatically on first run — not committed)
 - Saves the trained weights to `digit_classifier.pth`
 - Serves predictions through a Gradio interface: upload or draw a digit, get the predicted class
 
@@ -18,7 +18,7 @@ A convolutional neural network that classifies handwritten digits (0–9), packa
 ├── utils.py               # data loading and preprocessing
 ├── digit_classifier.pth   # trained weights
 ├── requirements.txt
-└── data/                  # MNIST data (downloads on first run)
+└── .gitignore
 ```
 
 ## Run it
@@ -45,8 +45,8 @@ Python · PyTorch · torchvision · Gradio · NumPy · Matplotlib
 ## What I'd improve next
 
 - [ ] Report test accuracy in this README (and add a confusion matrix image)
-- [ ] Add a `.gitignore` and stop committing `__pycache__/`
-- [ ] Delete the duplicate `torch.txt` (identical to `requirements.txt`)
+- [x] Add a `.gitignore` and stop committing `__pycache__/` and the dataset
+- [x] Delete the duplicate `torch.txt` (identical to `requirements.txt`)
 - [ ] Add a `Dockerfile` so the demo runs anywhere
 
 ---
